@@ -79,11 +79,13 @@ const tools = computed<ToolCategory[]>(() => [
           </div>
           <div>
             © {{ new Date().getFullYear() }}
+            <br/>
             <c-link target="_blank" rel="noopener" href="#">
               Created by Corentin Thomasset
             </c-link>
+            <br/>
             <c-link target="_blank" rel="noopener" href="#">
-              Mofieid by Fariz Dzulfiqar Nurzam
+               Modified by Fariz Dzulfiqar Nurzam
             </c-link>
           </div>
         </div>
@@ -107,11 +109,11 @@ const tools = computed<ToolCategory[]>(() => [
           </c-button>
         </c-tooltip>
 
-        <c-tooltip :tooltip="$t('home.uiLib')" position="bottom">
+        <!-- <c-tooltip :tooltip="$t('home.uiLib')" position="bottom">
           <c-button v-if="config.app.env === 'development'" to="/c-lib" circle variant="text" :aria-label="$t('home.uiLib')">
             <icon-mdi:brush-variant text-20px />
           </c-button>
-        </c-tooltip>
+        </c-tooltip> -->
 
         <command-palette />
 

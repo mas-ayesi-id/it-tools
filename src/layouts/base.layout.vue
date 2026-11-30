@@ -61,7 +61,7 @@ const tools = computed<ToolCategory[]>(() => [
           <div>
             IT-Tools
 
-            <c-link target="_blank" rel="noopener" :href="#">
+            <c-link target="_blank" rel="noopener" href="#">
               v{{ version }}
             </c-link>
 
@@ -71,7 +71,7 @@ const tools = computed<ToolCategory[]>(() => [
                 target="_blank"
                 rel="noopener"
                 type="primary"
-                :href="#"
+                href="#"
               >
                 {{ commitSha }}
               </c-link>

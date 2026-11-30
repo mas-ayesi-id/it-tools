@@ -7,6 +7,7 @@ WORKDIR /app
 COPY package.json pnpm-lock.yaml ./
 RUN npm install -g pnpm && pnpm i --frozen-lockfile
 COPY . .
+RUN cp -r node_modules/figlet/fonts public/figlet-fonts
 RUN pnpm build
 
 # production stage

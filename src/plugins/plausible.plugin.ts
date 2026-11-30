@@ -30,9 +30,10 @@ function createPlausibleInstance({
 
 export const plausible = {
   install: (app: App) => {
-    const plausible = createPlausibleInstance({ config: config.plausible });
-    plausible.enableAutoPageviews();
-
-    app.provide('plausible', plausible);
+    app.provide('plausible', { trackEvent: noop, enableAutoPageviews: () => noop });
+//    const plausible = createPlausibleInstance({ config: config.plausible });
+//    plausible.enableAutoPageviews();
+//
+//    app.provide('plausible', plausible);
   },
 };
